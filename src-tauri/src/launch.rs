@@ -221,7 +221,7 @@ pub async fn launch(
         ("assets_index_name".into(), asset_index),
         ("auth_uuid".into(), uuid),
         ("auth_access_token".into(), token),
-        ("user_type".into(), if account.kind == "microsoft" { "msa" } else { "legacy" }),
+        ("user_type".into(), if account.kind == "microsoft" { "msa".into() } else { "legacy".into() }),
         ("version_type".into(), version_type),
         ("natives_directory".into(), natives.to_string_lossy().to_string()),
         ("launcher_name".into(), "seuuxd launcher".into()),
