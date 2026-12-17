@@ -226,7 +226,7 @@ pub async fn launch(
         ("natives_directory".into(), natives.to_string_lossy().to_string()),
         ("launcher_name".into(), "seuuxd launcher".into()),
         ("launcher_version".into(), "0.1.0".into()),
-        ("classpath".into(), classpath_str),
+        ("classpath".into(), classpath_str.clone()),
         ("user_properties".into(), "{}".into()),
         ("game_assets".into(), paths::assets_dir().to_string_lossy().to_string()),
     ];
